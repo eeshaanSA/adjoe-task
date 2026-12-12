@@ -204,5 +204,6 @@ when the user accepts the terms card.
 
 ## More
 
+- [docs/INTEGRATION_GUIDE.md](docs/INTEGRATION_GUIDE.md): one-page guide for a fitness app team.
 - [PLAN.md](PLAN.md): research notes, including where the v4 docs and the SDK disagree.
 - [TESTING.md](TESTING.md): what was tested and how.
