@@ -1,0 +1,22 @@
+# Gradle and build output
+.gradle/
+build/
+**/build/
+.kotlin/
+
+# Local machine config (contains the path to your Android SDK)
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# macOS
+.DS_Store
+
+# Signing keys must never be committed
+*.jks
+*.keystore
